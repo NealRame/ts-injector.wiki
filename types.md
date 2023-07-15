@@ -34,7 +34,7 @@ Constructor type.
 
 #### Defined in
 
-[types.ts:15](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/types.ts#L15)
+[types.ts:15](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/types.ts#L15)
 
 ___
 
@@ -53,7 +53,7 @@ It can be a class, a function or a symbol.
 
 #### Defined in
 
-[types.ts:21](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/types.ts#L21)
+[types.ts:21](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/types.ts#L21)
 
 ___
 
@@ -80,4 +80,4 @@ Service option.
 
 #### Defined in
 
-[types.ts:26](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/types.ts#L26)
+[types.ts:26](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/types.ts#L26)

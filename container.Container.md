@@ -53,7 +53,7 @@ this container.
 
 #### Defined in
 
-[container.ts:220](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/container.ts#L220)
+[container.ts:220](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/container.ts#L220)
 
 ___
 
@@ -86,7 +86,7 @@ Get a value from the container.
 
 #### Defined in
 
-[container.ts:183](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/container.ts#L183)
+[container.ts:183](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/container.ts#L183)
 
 ___
 
@@ -110,7 +110,7 @@ true if the container knows about the given alias or service.
 
 #### Defined in
 
-[container.ts:168](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/container.ts#L168)
+[container.ts:168](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/container.ts#L168)
 
 ___
 
@@ -180,7 +180,7 @@ a class field decorator.
 
 #### Defined in
 
-[container.ts:151](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/container.ts#L151)
+[container.ts:151](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/container.ts#L151)
 
 ___
 
@@ -204,7 +204,7 @@ this container.
 
 #### Defined in
 
-[container.ts:247](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/container.ts#L247)
+[container.ts:247](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/container.ts#L247)
 
 ___
 
@@ -271,7 +271,7 @@ a class decorator.
 
 #### Defined in
 
-[container.ts:112](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/container.ts#L112)
+[container.ts:112](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/container.ts#L112)
 
 ___
 
@@ -302,4 +302,4 @@ this container.
 
 #### Defined in
 
-[container.ts:234](https://github.com/NealRame/ts-injector/blob/4231519/src/lib/container.ts#L234)
+[container.ts:234](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/container.ts#L234)
