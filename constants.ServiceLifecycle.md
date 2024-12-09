@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[constants.ts:2](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/constants.ts#L2)
+[src/lib/constants.ts:2](https://github.com/NealRame/ts-injector/blob/f322b0b/src/lib/constants.ts#L2)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[constants.ts:3](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/constants.ts#L3)
+[src/lib/constants.ts:3](https://github.com/NealRame/ts-injector/blob/f322b0b/src/lib/constants.ts#L3)

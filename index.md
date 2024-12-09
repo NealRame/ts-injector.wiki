@@ -6,6 +6,7 @@
 
 - [AliasOrValueUndefined](../wiki/index#aliasorvalueundefined)
 - [Container](../wiki/index#container)
+- [ServiceInvalidTargetKindError](../wiki/index#serviceinvalidtargetkinderror)
 - [ServiceLifecycle](../wiki/index#servicelifecycle)
 - [ServiceNotFoundError](../wiki/index#servicenotfounderror)
 - [TConstructor](../wiki/index#tconstructor)
@@ -24,6 +25,12 @@ ___
 ### Container
 
 Re-exports [Container](../wiki/container.Container)
+
+___
+
+### ServiceInvalidTargetKindError
+
+Re-exports [ServiceInvalidTargetKindError](../wiki/errors.ServiceInvalidTargetKindError)
 
 ___
 

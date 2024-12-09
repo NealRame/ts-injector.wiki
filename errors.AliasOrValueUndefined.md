@@ -42,7 +42,7 @@ Error.constructor
 
 #### Defined in
 
-[errors.ts:14](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/errors.ts#L14)
+[src/lib/errors.ts:14](https://github.com/NealRame/ts-injector/blob/f322b0b/src/lib/errors.ts#L14)
 
 ## Properties
 
@@ -56,7 +56,7 @@ Error.name
 
 #### Defined in
 
-[errors.ts:9](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/errors.ts#L9)
+[src/lib/errors.ts:9](https://github.com/NealRame/ts-injector/blob/f322b0b/src/lib/errors.ts#L9)
 
 ## Accessors
 
@@ -76,4 +76,4 @@ Error.message
 
 #### Defined in
 
-[errors.ts:21](https://github.com/NealRame/ts-injector/blob/f3cf096/src/lib/errors.ts#L21)
+[src/lib/errors.ts:21](https://github.com/NealRame/ts-injector/blob/f322b0b/src/lib/errors.ts#L21)
